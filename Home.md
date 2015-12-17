@@ -4,8 +4,11 @@ Welcome to the WKWebSQL wiki!
 This code is under the MIT License.
 
 The package requires 3 external libraries
+
 https://github.com/stephencelis/SQLite.swift
+
 https://github.com/SwiftyJSON/SwiftyJSON
+
 https://github.com/XWebView
 
 
